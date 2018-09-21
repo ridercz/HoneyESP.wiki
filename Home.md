@@ -14,3 +14,4 @@ The following features are planned for future development (pull requests welcome
 * Optional support for OLED displays (showing number of connected clients, submitted forms etc.).
 * Design for 3D printed case, possibly with embedded battery.
 * Support for SPIFFS instead of SD card.
+* Support for masked credentials (store or present only few characters and mask rest with asterisks).
