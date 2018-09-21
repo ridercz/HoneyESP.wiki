@@ -8,9 +8,9 @@ The code is fairly straightforward.
 
 The only parameter you probably need to configure is `SDCARD_CS_PIN`. It defaults to `SS`, but on some boards you would need to manually specify pin where the `CS` of SD card module is connected to.
 
-If you define `BLOCK_DATALOG_REQUEST` (off by default), requests to `/datalog.txt` will be blocked and the server would return `404 Not Found`. The only way to access the file would be by reading the SD card.
+If you define `BLOCK_DATALOG_REQUEST` (off by default), requests to results data file (default `datalog.txt`) will be blocked and the server would return `404 Not Found`. The only way to access the file would be by reading the SD card.
 
-The `BLOCK_SSID_REQUEST` (on by default) blocks requests to `/ssid.txt` in the same fashion.
+The `BLOCK_SSID_REQUEST` (on by default) blocks requests to SSID configuration file (default `ssid.txt`) in the same fashion.
 
 ### Full list of `#define` configuration options
 
