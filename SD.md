@@ -10,7 +10,7 @@ The card is to be formatted using the FAT file system. The SD library is not abl
 
 ## Captive Portal Website Contents
 
-Root of the web site is root of the SD card. The default file is named `index.htm`. The [SD](https://github.com/ridercz/HoneyESP/tree/master/HoneyESP-SD/SD) folder contains default portal implementation. For practical reasons you'll probably need to change the site graphics.
+Root of the web site is root of the SD card. The default file is named `index.htm`. The [data](https://github.com/ridercz/HoneyESP/tree/master/HoneyESP-SD/data) folder contains default portal implementation. For practical reasons you'll probably need to change the site graphics.
 
 ### The Login Postback URL
 
