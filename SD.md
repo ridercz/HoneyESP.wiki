@@ -1,14 +1,16 @@
-This project uses SD/MicroSD card for three purposes.
+This project uses SD/MicroSD card for three purposes:
 
 * Storing the portal website contents.
 * Storing configuration (SSID name).
 * Storing the captured credentials.
 
+If you are used the SPIFFS version of firmware, the files are stored in the virtual file system instead of the card. The structure remains the same, though.
+
 The card is to be formatted using the FAT file system. The SD library is not able to use long file names, so you have to conform to the 8.3 filenames.
 
 ## Captive Portal Website Contents
 
-Root of the web site is root of the SD card. The default file is named `index.htm`. The [SD](https://github.com/ridercz/HoneyESP/tree/master/SD) folder contains default portal implementation. For practical reasons you'll probably need to change the site graphics.
+Root of the web site is root of the SD card. The default file is named `index.htm`. The [SD](https://github.com/ridercz/HoneyESP/tree/master/HoneyESP-SD/SD) folder contains default portal implementation. For practical reasons you'll probably need to change the site graphics.
 
 ### The Login Postback URL
 
