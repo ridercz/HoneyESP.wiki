@@ -3,7 +3,7 @@ The firmware is written on Arduino platform and designed for [Arduino IDE](https
 There are two firmware versions:
 
 * [HoneyESP-SD](https://github.com/ridercz/HoneyESP/tree/master/HoneyESP-SD) uses SD/MicroSD card for storage,
-* [HoneyESP-SPIFFS](https://github.com/ridercz/HoneyESP/tree/master/HoneyESP-SD) uses embedded SPIFFS memory.
+* [HoneyESP-SPIFFS](https://github.com/ridercz/HoneyESP/tree/master/HoneyESP-SPIFFS) uses embedded SPIFFS memory.
 
 All required libraries are part of default installation of Arduino IDE. The code is fairly straightforward.
 
