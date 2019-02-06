@@ -8,7 +8,7 @@ The SD card shield is needed only for SD version; the SPIFFS version needs only 
 
 Connect the SD card shield to microcontroller via I2C and choose chip select (CS) pin. This tutorial expects you are using the D1 mini and MicroSD shield that stacks onto it.
 
-## Electrical Connections
+### Electrical Connections
 
 D1 mini | Shield
 ------- | ------
