@@ -41,6 +41,8 @@ There is no required configuration for SPIFFS version, as you don't have to spec
 
 The files that are stored on SD card in the SD version are to be uploaded to SPIFFS using the following procedure:
 
+> The following instructions are intended for ESP8266. See [ESP32 Notes](ESP32_Notes) if you are using ESP32-based board.
+
 ### Install the Arduino ESP8266FS Plugin
 
 You have to do this only once.

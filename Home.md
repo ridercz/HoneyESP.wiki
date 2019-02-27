@@ -1,9 +1,10 @@
-The **HoneyESP Project** is fake captive portal/honeypot for ESP8266-based microcontroller boards (NodeMCU, Wemos D1 etc).
+The **HoneyESP Project** is fake captive portal/honeypot for microcontroller boards based on ESP8266 (NodeMCU, Wemos D1 etc.) or ESP32.
 
 * [Hardware setup](Hardware)
 * [SD card configuration](SD)
 * [Building firmware](Firmware)
 * [Using the honeypot](Usage)
+* [Notes for using ESP32](ESP32_Notes)
 
 ## Further Development Plans
 
